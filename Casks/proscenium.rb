@@ -1,6 +1,6 @@
 cask "proscenium" do
-  version "1.0.5"
-  sha256 "6458a6842643fe9b01847157ea538d48db4f9711119bbdbbb645e1f96d2aca74"
+  version "1.1.0"
+  sha256 "4f9a579b8deb72da2fa838f7c63773842b15486d2ee63c660ed1dc51ae730809"
 
   url "https://updates.proscenium.ink/v1/download/v#{version}/Proscenium_#{version}_universal.dmg"
   name "Proscenium"
